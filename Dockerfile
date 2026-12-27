@@ -21,7 +21,7 @@ COPY src/ ./src/
 
 # Production model files are supplied by GitHub Actions
 # Download the model from the GitHub release
-ARG MODEL_URL=https://github.com/sambuaskhitha07-blip/el_66b5-akshitha-_ticketrouter/releases/download/model-v1.0.0/ticketrouter-model-v1.zip
+ARG MODEL_URL=https://github.com/sambuakshitha07-blip/el_66b5-akshitha-_ticketrouter/releases/download/model-v1.0.0/ticketrouter-model-v1.1.zip
 RUN python -c "import urllib.request, zipfile; urllib.request.urlretrieve('${MODEL_URL}', '/tmp/m.zip'); zipfile.ZipFile('/tmp/m.zip').extractall('models')" \
  && rm /tmp/m.zip \
  && test -f models/config.json && test -f models/model.pt && test -f models/featurizer.json
